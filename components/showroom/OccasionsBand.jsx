@@ -78,7 +78,7 @@ export default function OccasionsBand() {
           </p>
           <p className="mt-4 max-w-sm text-[13.5px] leading-[1.75] text-noir/55">
             Persönliche Beratung im Showroom Hamburg — nach Termin, mit Zeit
-            für jede Naht.
+            für Ihre Fragen.
           </p>
         </div>
         <a

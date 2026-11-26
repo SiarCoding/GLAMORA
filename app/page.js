@@ -20,7 +20,7 @@ export default function Home() {
       <GlamoraHero />
       <ShowroomSection />
       <GarderobeSection />
-      {/* Scroll film „Getragen von einer Einzigen" — closing CTA before the booking section. */}
+      {/* Scroll film „Ihr Abend. Ihr Kleid." — closing CTA before the booking section. */}
       <HeroSequence />
       <FittingSection />
       <HomeFacts />

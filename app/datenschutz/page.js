@@ -10,7 +10,7 @@ export const metadata = {
 
 /* Vorlage — vor dem Livegang von einer fachkundigen Person prüfen lassen und
  * um Hoster, Analytics-Tool o. Ä. ergänzen, sobald etwas davon eingesetzt wird. */
-const HOSTER = "[Name und Anschrift des Hosters – bitte ergänzen]";
+const HOSTER = "Hostinger International Ltd., 61 Lordou Vironos Street, 6023 Larnaca, Zypern";
 
 const h = "font-display text-[24px] text-noir";
 
@@ -21,13 +21,14 @@ export default function Datenschutz() {
       <p>
         {SITE.legalName}, {SITE.street}, {SITE.zip} {SITE.city}, E-Mail:{" "}
         <a href={`mailto:${SITE.email}`} className="underline">{SITE.email}</a>
+        {SITE.phone ? `, Telefon: ${SITE.phone}` : ""}
       </p>
       <h2 className={h}>2. Hosting und Server-Logfiles</h2>
       <p>
         Diese Website wird bei {HOSTER} gehostet. Beim Aufruf werden technisch notwendige Daten
         (IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser, Betriebssystem, Referrer) in
         Server-Logfiles verarbeitet, um die Website sicher und stabil bereitzustellen
-        (Art. 6 Abs. 1 lit. f DSGVO). Die Logfiles werden nach kurzer Zeit gelöscht.
+        (Art. 6 Abs. 1 lit. f DSGVO). Hostinger verarbeitet die Daten in unserem Auftrag. Die Logfiles werden nach kurzer Zeit gelöscht.
       </p>
       <h2 className={h}>3. Cookies und Tracking</h2>
       <p>Diese Website setzt keine Cookies und verwendet keine Tracking- oder Analysedienste.</p>
@@ -36,7 +37,7 @@ export default function Datenschutz() {
         Die verwendeten Schriften (Urbanist, Cormorant Garamond) werden lokal von unserem Server
         geladen. Es findet keine Verbindung zu Google Fonts oder anderen Drittanbietern statt.
       </p>
-      <h2 className={h}>5. Kontakt per E-Mail{SITE.whatsapp ? " oder WhatsApp" : ""}</h2>
+      <h2 className={h}>5. Kontakt per E-Mail{SITE.phone ? ", Telefon" : ""}{SITE.whatsapp ? " oder WhatsApp" : ""}</h2>
       <p>
         Wenn Sie uns kontaktieren, verarbeiten wir Ihre Angaben (z. B. Name, Anlass, Größe,
         Wunschtermin), um Ihre Anfrage zu beantworten und einen Termin zu vereinbaren

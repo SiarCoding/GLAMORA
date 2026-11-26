@@ -14,13 +14,12 @@
 //
 // color / material feed the Product structured data.
 //
-// Names and copy are placeholders until the atelier's real product names are
-// in. `productUrl: null` = no product page yet; the CTA then books a fitting.
+// The gowns carry no product names — `line` (descriptive) is the only title.
+// `productUrl: null` = no product page yet; the CTA then books a fitting.
 // `price` (number, EUR) — TODO: echten Preis je Robe eintragen → Offer im Schema.
 export const GOWNS = [
   {
     id: "olive-perlen-korsett",
-    name: "Oliva",
     line: "Korsett-Robe in Olivsatin",
     details: ["Satin-Corsage mit Manschettenausschnitt", "Rock mit Perlen- und Kristallgirlanden", "Bodenlang, schmale Silhouette"],
     color: "Olivgrün", material: "Satin, Perlen, Kristalle",
@@ -29,7 +28,6 @@ export const GOWNS = [
   },
   {
     id: "bordeaux-chiffon-schal",
-    name: "Rubina",
     line: "Chiffonrobe in Bordeaux mit Schal",
     details: ["Geraffte, trägerlose Corsage", "Kristallborte an Ausschnitt und Taille", "Fließender Schulterschal, Plissee-Chiffon"],
     color: "Bordeaux", material: "Chiffon, Kristalle",
@@ -38,7 +36,6 @@ export const GOWNS = [
   },
   {
     id: "navy-perlen-korsett",
-    name: "Notte",
     line: "Korsett-Robe in Nachtblau",
     details: ["Satin-Corsage mit Manschettenausschnitt", "Tüllrock, vollflächig perlenbestickt", "Bodenlang, schmale Silhouette"],
     color: "Nachtblau", material: "Satin, Tüll, Perlen",
@@ -47,7 +44,6 @@ export const GOWNS = [
   },
   {
     id: "rosa-neckholder",
-    name: "Rosé",
     line: "Neckholder-Robe in Blush",
     details: ["Tiefer V-Ausschnitt, Neckholder", "Kristallbesetzter Taillenbund", "Weiter Plissee-Chiffon"],
     color: "Blush-Rosa", material: "Plissee-Chiffon, Kristalle",
@@ -56,7 +52,6 @@ export const GOWNS = [
   },
   {
     id: "noir-halbmond",
-    name: "Luna Noir",
     line: "Drapierte Satinrobe mit Kristall-Halbmond",
     details: ["Stehkragen, lange Ärmel", "Asymmetrische Raffung an der Taille", "Chiffonrock, Kristallornament an der Hüfte"],
     color: "Schwarz", material: "Satin, Chiffon, Kristalle",
@@ -65,7 +60,6 @@ export const GOWNS = [
   },
   {
     id: "champagner-satin",
-    name: "Champagne",
     line: "Satin-Meerjungfrau mit Kristallborten",
     details: ["Fließender Seidensatin", "Kristallborte am Ausschnitt und Schößchen", "Sanfte Schleppe"],
     color: "Champagner", material: "Seidensatin, Kristalle",
@@ -74,7 +68,6 @@ export const GOWNS = [
   },
   {
     id: "bordeaux-plissee",
-    name: "Bordeaux",
     line: "Plissee-Robe mit Kristallkragen",
     details: ["Feines Satin-Plissee", "Ballonärmel mit Schleifenbündchen", "Kristallkragen und Kristallgürtel"],
     color: "Bordeaux", material: "Satin-Plissee, Kristalle",
@@ -83,7 +76,6 @@ export const GOWNS = [
   },
   {
     id: "oliv-chiffon-schal",
-    name: "Verde",
     line: "Chiffonrobe in Salbeioliv mit Schal",
     details: ["Geraffte, trägerlose Corsage", "Kristallborte an Ausschnitt und Taille", "Fließender Schulterschal, Plissee-Chiffon"],
     color: "Salbeioliv", material: "Chiffon, Kristalle",
@@ -92,7 +84,6 @@ export const GOWNS = [
   },
   {
     id: "salbei-pailletten",
-    name: "Salvia",
     line: "Meerjungfrau-Robe in Salbei",
     details: ["Herzausschnitt, perlenbesetzte Neckholder-Träger", "Pailletten, Perlen und Kristalle", "Transparente Cape-Ärmel"],
     color: "Salbeigrün", material: "Pailletten, Perlen, Tüll",
@@ -101,7 +92,6 @@ export const GOWNS = [
   },
   {
     id: "sand-spitze",
-    name: "Sabbia",
     line: "Off-Shoulder-Robe mit Spitzencorsage",
     details: ["Portrait-Kragen, schulterfrei", "Spitzencorsage mit Perlen, spitze Taille", "Weiter Chiffonrock"],
     color: "Sand-Beige", material: "Spitze, Perlen, Chiffon",
@@ -110,7 +100,6 @@ export const GOWNS = [
   },
   {
     id: "rosa-floral-korsett",
-    name: "Fiore",
     line: "Blüten-Corsage in Rosé",
     details: ["Corsage mit 3D-Blütenapplikationen", "Transparenter Chiffon-Schal", "Weiter, bodenlanger Chiffonrock"],
     color: "Rosé", material: "Blütenapplikationen, Chiffon",
@@ -119,7 +108,6 @@ export const GOWNS = [
   },
   {
     id: "ivory-drapee",
-    name: "Perla",
     line: "Drapierte Corsage in Ivory",
     details: ["Gerafftes Satin-Bustier", "Bodenlanger Plissee-Chiffon", "Zarte transparente Träger"],
     color: "Ivory", material: "Satin, Plissee-Chiffon",

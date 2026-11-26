@@ -22,6 +22,7 @@ export default function NotFound() {
     <main id="inhalt" className="relative bg-porcelain">
       <Navigation />
       <section className="mx-auto max-w-[920px] px-6 pb-28 pt-40 md:px-10 md:pt-52">
+        <p className="mb-5 text-[11px] uppercase tracking-widest2 text-gold-600">Fehler 404</p>
         <h1 className="font-display text-[44px] leading-[1.05] tracking-tight text-noir md:text-[64px]">
           Diese Seite gibt es nicht.
         </h1>

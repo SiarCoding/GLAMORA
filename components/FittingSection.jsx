@@ -20,13 +20,13 @@ export default function FittingSection() {
         </div>
 
         <h2 className="font-display text-[44px] leading-[1.05] tracking-tight text-noir md:text-[72px]">
-          Vereinbaren Sie einen
+          Vereinbaren Sie Ihren
           <br />
-          <span className="italic text-gold-500">exklusiven</span> Termin.
+          <span className="italic text-gold-500">persönlichen</span> Termin.
         </h2>
 
         <p className="mx-auto mt-8 max-w-lg text-[14px] leading-[1.85] text-noir/55">
-          Unser Hamburger Atelier empfängt jeweils eine einzige Kundin. Champagner wird serviert. Die Roben werden privat präsentiert. Das Gespräch bleibt unbeschwert von der Zeit.
+          In unserer Boutique in Hamburg-Harburg nehmen wir uns {SITE.facts.appointmentLength} Zeit für Sie. Nennen Sie uns Anlass, Größe und Budget – Ihre Vorauswahl hängt bereit.
         </p>
 
         <div className="mt-12 flex flex-col items-center justify-center gap-6 md:flex-row">
@@ -35,7 +35,7 @@ export default function FittingSection() {
             className="group relative inline-flex items-center justify-center gap-4 overflow-hidden bg-noir px-10 py-5 text-[11px] uppercase tracking-widest2 text-porcelain transition-all"
           >
             <span className="absolute inset-0 -translate-x-full bg-gold transition-transform duration-700 group-hover:translate-x-0" />
-            <span className="relative transition-colors duration-300 group-hover:text-black">Exklusiven Termin buchen</span>
+            <span className="relative transition-colors duration-300 group-hover:text-black">Termin anfragen</span>
             <span aria-hidden className="relative h-px w-6 bg-current transition-all group-hover:w-10" />
           </a>
           <a
@@ -49,19 +49,19 @@ export default function FittingSection() {
         <div className="mt-24 grid grid-cols-1 gap-10 border-t border-line pt-12 text-left md:grid-cols-3">
           <div>
             <div className="text-[10px] uppercase tracking-widest2 text-gold-600">
-              Atelier
+              Boutique
             </div>
             <div className="mt-3 font-display text-[18px] text-noir">
               Lüneburger Straße 33
             </div>
-            <div className="mt-1 text-[12px] text-noir/45">21073 Hamburg-Harburg · nach Vereinbarung</div>
+            <div className="mt-1 text-[12px] text-noir/45">21073 Hamburg-Harburg · Anprobe mit Termin</div>
           </div>
           <div>
             <div className="text-[10px] uppercase tracking-widest2 text-gold-600">
               Öffnungszeiten
             </div>
             <div className="mt-3 font-display text-[18px] text-noir">
-              Di — Sa · 11—19 Uhr
+              {`${SITE.hours[0].label} · ${SITE.hours[0].opens.replace(/^0/, "")} – ${SITE.hours[0].closes} Uhr`}
             </div>
             <div className="mt-1 text-[12px] text-noir/45">Private Termine auf Anfrage</div>
           </div>

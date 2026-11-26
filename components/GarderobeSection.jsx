@@ -42,7 +42,7 @@ function productJsonLd() {
       position: i + 1,
       item: {
         "@type": "Product",
-        name: `${g.name} – ${g.line}`,
+        name: g.line,
         description: `${g.line}: ${g.details.join(", ")}.`,
         image: `${SITE_URL}/abendkleider/${g.id}-4k.webp`,
         category: "Abendkleid",
@@ -128,7 +128,7 @@ export default function GarderobeSection() {
           <div className="mb-6 flex items-center gap-3 md:mb-8">
             <span className="h-px w-10 bg-gold" />
             <span className="text-[10.5px] uppercase tracking-widest2 text-gold-600">
-              Die Garderobe · Atelier Hamburg
+              Die Garderobe · Boutique Hamburg
             </span>
           </div>
           {/* flex-wrap: the lede sits beside the headline where both fit, else below. */}
@@ -143,7 +143,7 @@ export default function GarderobeSection() {
               {GOWNS.length} von {SITE.facts.models} Modellen aus der GLAMORA Dubai Kollektion:
               Korsett-Roben mit Perlenstickerei, Plissee-Kleider mit Kristallgürtel,
               Chiffon-Roben mit Schal und Meerjungfrau-Kleider aus Satin. Jedes Modell
-              können Sie nach Vereinbarung in unserem Atelier in Hamburg anprobieren.
+              können Sie nach Vereinbarung in unserer Boutique in Hamburg anprobieren.
             </p>
           </div>
         </div>
@@ -182,9 +182,8 @@ export default function GarderobeSection() {
               N° {pad(caption + 1)} / {pad(GOWNS.length)}
             </div>
             <div className="mt-2 font-display text-[28px] leading-tight text-noir md:text-[34px]">
-              {GOWNS[caption].name}
+              {GOWNS[caption].line}
             </div>
-            <div className="mt-1 text-[13px] text-noir/55">{GOWNS[caption].line}</div>
           </div>
         ) : (
           <div className="garderobe-caption text-[11px] uppercase tracking-widest2 text-noir/40">
@@ -318,7 +317,7 @@ function GownOnRail({ gown: g, index, active, warm, onActivate, onDeactivate, on
           pointer.current = "mouse";
           if (!touchTap) onOpen();
         }}
-        aria-label={`${g.name} – ${g.line}. Details öffnen`}
+        aria-label={`${g.line}. Details öffnen`}
         className="garderobe-slot block cursor-pointer outline-none focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-gold/70"
       />
       <video
@@ -479,7 +478,7 @@ function GownDialog({ index, onIndex, onClose }) {
           <img
             key={g.id}
             src={`/abendkleider/${g.id}-4k.webp`}
-            alt={`${g.name} – ${g.line}`}
+            alt={g.line}
             onLoad={() => setLoaded(true)}
             className="garderobe-detail-img absolute inset-0 h-full w-full object-contain"
             style={{ opacity: loaded ? 1 : 0 }}
@@ -497,11 +496,10 @@ function GownDialog({ index, onIndex, onClose }) {
             </div>
             <h3
               id="gown-dialog-title"
-              className="mt-5 font-display text-[40px] leading-[1.02] tracking-tight text-noir md:text-[64px]"
+              className="mt-5 font-display text-[30px] leading-[1.08] tracking-tight text-noir md:text-[46px]"
             >
-              {g.name}
+              {g.line}
             </h3>
-            <p className="mt-3 text-[15px] text-noir/60">{g.line}</p>
             <ul className="mt-8 hidden space-y-3 border-t border-line pt-8 md:block">
               {g.details.map((d) => (
                 <li key={d} className="flex gap-3 text-[13.5px] leading-relaxed text-noir/70">

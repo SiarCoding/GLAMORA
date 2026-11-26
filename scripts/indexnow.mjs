@@ -3,7 +3,7 @@
 //   node scripts/indexnow.mjs /abaya-hamburg /tr/abiye-hamburg
 // The key file public/<KEY>.txt must be reachable on the live domain.
 
-const SITE = "https://glamora.hamburg";
+const SITE = "https://glamora-hamburg.de";
 const KEY = "710bfbef7583d066466b5d329815add1";
 
 async function sitemapUrls() {

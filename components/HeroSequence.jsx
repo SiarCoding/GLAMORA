@@ -11,25 +11,25 @@ const BASE_PATH = "/hero-sequence";
 const CHAPTERS = [
   {
     eyebrow: "Die Dubai Kollektion",
-    title: "Handgefertigte\nVollendung",
-    body: "Couture-Abendroben, geboren in den Ateliers von Dubai. Neu erdacht für die Frauen Hamburgs.",
+    title: "Abendmode\naus Dubai",
+    body: "Abendkleider aus Dubai, ausgewählt für Ihren Anlass – zum Anprobieren in Hamburg-Harburg.",
     start: 0.07,
     end: 0.38,
   },
   {
-    eyebrow: "Einhundert Hände",
-    title: "Bestickt\nin Stille",
-    body: "Jede Robe trägt zwischen 400 und 900 Stunden Handarbeit — Seidenfaden, Glaskristall, Perlen von Hand gelegt.",
+    eyebrow: "Stoff & Detail",
+    title: "Kristalle\nund Perlen",
+    body: "Satin, Chiffon und Tüll, dazu Stickerei, Perlen und Kristalle – von schlicht bis festlich.",
     start: 0.38,
     end: 0.7,
   },
   {
-    eyebrow: "Nur nach Vereinbarung",
-    title: "Getragen von\neiner Einzigen",
-    body: "Jedes Stück bleibt einer einzigen Kundin vorbehalten. Keine Reproduktion. Kein zweiter Auftritt.",
+    eyebrow: "Ihre Anprobe",
+    title: "Ihr Abend.\nIhr Kleid.",
+    body: "Mit Termin hängt Ihre Vorauswahl bereit. Ist Ihre Größe nicht da, bestellen wir sie nach Möglichkeit aus Dubai.",
     start: 0.7,
     end: 1.0,
-    cta: { label: "Exklusiven Termin vereinbaren", href: "#anprobe" },
+    cta: { label: "Termin vereinbaren", href: "#anprobe" },
   },
 ];
 
@@ -139,7 +139,7 @@ export default function HeroSequence() {
               />
             </div>
             <div className="mt-4 text-[10px] uppercase tracking-widest2 text-noir/40">
-              Das Atelier öffnet
+              Die Boutique öffnet
             </div>
           </div>
         </div>
